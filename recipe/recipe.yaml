@@ -1,5 +1,5 @@
 context:
-  version: "1.3.2"
+  version: "1.4.0"
 
 package:
   name: e3sm-siteview
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/e/e3sm-siteview/e3sm_siteview-${{ version }}.tar.gz
-  sha256: 810faeda41d58dc67c2f7ab1de9c757412e5ce2170da197dc55a8d121ec84cdf
+  sha256: f46281aa9c0163fb43fb638c8ff4aeef3da336ae3c45f0e3e2ff5257142df0cd
 
 build:
   number: 0
